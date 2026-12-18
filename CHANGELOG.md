@@ -4,6 +4,8 @@ All notable changes to `@vaibot/claudecode-circuitbreaker-plugin`.
 
 ## [Unreleased]
 
+## [1.3.3] — 2026-12-18 — the approval dialog, end to end
+
 ### Fixed
 - **Every second gated edit to a file was denied `Approval not approved (status=pending)`.**
   The retry pointer was keyed `tool | "Edit <file_path>" | cwd`, so all edits to one file
